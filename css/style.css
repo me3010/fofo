@@ -168,7 +168,10 @@ clip-path: polygon(0 0, 100% 0, 77% 100%, 0 100%);
   .bb {
     width: 100% !important; 
     margin-left: 0 !important;
-  
+
+  }
+  .df{
+    flex-wrap: wrap;
   }
  
 }
